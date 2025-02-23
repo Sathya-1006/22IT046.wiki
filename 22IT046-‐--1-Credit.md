@@ -43,3 +43,8 @@
 
 ![image](https://github.com/user-attachments/assets/430586ae-2016-4028-8f54-ab153564c851)
 
+11. To track the version:
+
+`git log`
+
+![image](https://github.com/user-attachments/assets/0409c634-08bd-47a2-bdd1-68adec6cb4a0)
