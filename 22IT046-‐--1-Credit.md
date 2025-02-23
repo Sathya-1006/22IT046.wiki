@@ -22,5 +22,10 @@
 7. Adding the file to repo:
 ![image](https://github.com/user-attachments/assets/202cd0a2-70b7-466d-aba8-04d4b2dc8d4d)
 
-8. Before commit:
+8. Before commit: (adding user name)
 ![image](https://github.com/user-attachments/assets/b9d6cac7-5b84-4cc4-8a85-3a0c7da44f41)
+
+9.Adding mail id:
+![image](https://github.com/user-attachments/assets/3486c786-d26b-4bb3-9afd-91ea6e8f2f4a)
+
+
