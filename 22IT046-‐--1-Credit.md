@@ -22,3 +22,5 @@
 7. Adding the file to repo:
 ![image](https://github.com/user-attachments/assets/202cd0a2-70b7-466d-aba8-04d4b2dc8d4d)
 
+8. Before commit:
+![image](https://github.com/user-attachments/assets/b9d6cac7-5b84-4cc4-8a85-3a0c7da44f41)
