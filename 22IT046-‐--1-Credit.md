@@ -8,7 +8,8 @@
 
 3. Creation of Github account
 4. Created DockerHub account -sathyapm1006
-5. Creating directory
+5. Creating directory - converting normal folder to git folder
+`git init`
 ![image](https://github.com/user-attachments/assets/2375c8a2-aeb9-445c-a03b-150b57d336b0)
 
 6. Creating a new text file:
