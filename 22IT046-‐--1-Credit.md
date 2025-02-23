@@ -59,3 +59,16 @@
 
 
 ![image](https://github.com/user-attachments/assets/5c83b95c-7f5a-4546-9800-633974c7022e)
+
+14. When creating Readme file:
+
+`git remote add origin https://github.com/Sathya-1006/22IT046.git`
+
+`git pull`
+
+`git pull origin main --allow-unrelated-histories`
+
+`git push origin -u main`
+
+![image](https://github.com/user-attachments/assets/5407fc0c-8212-482d-9caa-249e7bb558ca)
+
