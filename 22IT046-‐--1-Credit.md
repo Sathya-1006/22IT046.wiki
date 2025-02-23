@@ -5,3 +5,6 @@
 
 ### 2. Docker Installation
 ![image](https://github.com/user-attachments/assets/ed355a14-271e-46e6-917f-9de0178900db)
+
+3. Creation of Github account
+4. Created DockerHub account -sathyapm1006
