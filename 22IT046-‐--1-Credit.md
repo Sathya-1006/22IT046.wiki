@@ -4,13 +4,17 @@
 ![image](https://github.com/user-attachments/assets/4d61cbe7-7986-418d-9b91-36650c6efefe)
 
 ### 2. Docker Installation
+
 ![image](https://github.com/user-attachments/assets/ed355a14-271e-46e6-917f-9de0178900db)
 
-3. Creation of Github account
-4. Created DockerHub account -sathyapm1006
-5. Creating directory - converting normal folder to git folder
+### 3. Creation of Github account
+### 4. Created DockerHub account -sathyapm1006
+### 5. Creating directory - converting normal folder to git folder
+
 `git init`
+
 ![image](https://github.com/user-attachments/assets/2375c8a2-aeb9-445c-a03b-150b57d336b0)
 
-6. Creating a new text file:
+### 6. Creating a new text file:
+
 ![image](https://github.com/user-attachments/assets/55d7e26e-b569-4b53-940f-6bd1c364752e)
