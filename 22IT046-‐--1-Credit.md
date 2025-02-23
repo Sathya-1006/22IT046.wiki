@@ -50,9 +50,12 @@
 ![image](https://github.com/user-attachments/assets/0409c634-08bd-47a2-bdd1-68adec6cb4a0)
 
 
-12. To see current branch:
+### 12. To see current branch:
+
+
 ![image](https://github.com/user-attachments/assets/4e083240-08cc-4e4f-b65c-ce7414d168b0)
 
-13. To switch to main branch:
+### 13. To switch to main branch:
+
 
 ![image](https://github.com/user-attachments/assets/5c83b95c-7f5a-4546-9800-633974c7022e)
