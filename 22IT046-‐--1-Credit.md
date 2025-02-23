@@ -23,11 +23,20 @@
 ![image](https://github.com/user-attachments/assets/202cd0a2-70b7-466d-aba8-04d4b2dc8d4d)
 
 8. Before commit: (adding user name)
+
+`git config --global user.name "GitHub username"`
+
 ![image](https://github.com/user-attachments/assets/b9d6cac7-5b84-4cc4-8a85-3a0c7da44f41)
 
 9.Adding mail id:
+
+`git config --global user.email "GitHub mail-id"`
+
 ![image](https://github.com/user-attachments/assets/3486c786-d26b-4bb3-9afd-91ea6e8f2f4a)
 
 10. Committing:
+
+`git commit -m "message"`
+
 ![image](https://github.com/user-attachments/assets/430586ae-2016-4028-8f54-ab153564c851)
 
