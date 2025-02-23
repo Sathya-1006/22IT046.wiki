@@ -18,3 +18,7 @@
 ### 6. Creating a new text file:
 
 ![image](https://github.com/user-attachments/assets/55d7e26e-b569-4b53-940f-6bd1c364752e)
+
+7. Adding the file to repo:
+![image](https://github.com/user-attachments/assets/202cd0a2-70b7-466d-aba8-04d4b2dc8d4d)
+
