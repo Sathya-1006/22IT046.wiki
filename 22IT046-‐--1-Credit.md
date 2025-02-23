@@ -28,4 +28,6 @@
 9.Adding mail id:
 ![image](https://github.com/user-attachments/assets/3486c786-d26b-4bb3-9afd-91ea6e8f2f4a)
 
+10. Committing:
+![image](https://github.com/user-attachments/assets/430586ae-2016-4028-8f54-ab153564c851)
 
