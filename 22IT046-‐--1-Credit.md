@@ -11,3 +11,5 @@
 5. Creating directory
 ![image](https://github.com/user-attachments/assets/2375c8a2-aeb9-445c-a03b-150b57d336b0)
 
+6. Creating a new text file:
+![image](https://github.com/user-attachments/assets/55d7e26e-b569-4b53-940f-6bd1c364752e)
