@@ -48,3 +48,7 @@
 `git log`
 
 ![image](https://github.com/user-attachments/assets/0409c634-08bd-47a2-bdd1-68adec6cb4a0)
+
+
+12. To see current branch:
+![image](https://github.com/user-attachments/assets/4e083240-08cc-4e4f-b65c-ce7414d168b0)
