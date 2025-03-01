@@ -79,3 +79,9 @@
 ## After deleting:
 
 ![image](https://github.com/user-attachments/assets/5c440462-1d20-4624-bb0a-729ea8452729)
+
+11) Pulling another image:
+
+`docker pull docker/getting-started`
+
+![image](https://github.com/user-attachments/assets/031b0a29-6e87-43d6-9412-581a3f83cd1f)
