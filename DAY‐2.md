@@ -42,12 +42,12 @@
 
 ![image](https://github.com/user-attachments/assets/773ea4b3-0439-4c07-a27a-018321fe45a1)
 
-8) To run docker image:
+# 8) To run docker image:
 
-`docker run hello-world`
+## `docker run hello-world`
 
 ![image](https://github.com/user-attachments/assets/afd7b58f-c909-4af6-849a-7bab2b61968d)
 
-In docker desktop -> After running `docker run hello-world` command:
+## In docker desktop -> After running `docker run hello-world` command:
 
 ![image](https://github.com/user-attachments/assets/7b7900fa-6938-44d4-b13e-9a4445c6906a)
