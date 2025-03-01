@@ -88,9 +88,9 @@
 
 # To see the pulled image:
 
-`docker images`
+## `docker images`
 or
-`docker image ls`
+## `docker image ls`
 
 ls=> list
 
