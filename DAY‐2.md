@@ -40,5 +40,4 @@
 
 -> rmi = remove image
 
-
-![image](https://github.com/user-attachments/assets/ddf97e4b-7b1b-4162-8466-6b60d486a0b3)
+![image](https://github.com/user-attachments/assets/773ea4b3-0439-4c07-a27a-018321fe45a1)
