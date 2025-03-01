@@ -128,10 +128,12 @@ ls=> list
 
 ![image](https://github.com/user-attachments/assets/03201c35-2632-48ae-8e33-a27538591ce9)
 
-15) `docker login`
+# 15) To login and logout from docker desktop using cmd:
+
+## `docker login`
 
 ![image](https://github.com/user-attachments/assets/8e8c1601-debb-481f-9bed-3768d5c53006)
 
-`docker logout`
+## `docker logout`
 
 ![image](https://github.com/user-attachments/assets/36620347-f38e-4748-b23f-69350ddb5961)
