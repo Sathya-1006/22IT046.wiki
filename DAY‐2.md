@@ -68,10 +68,14 @@
 
 ![image](https://github.com/user-attachments/assets/57938453-256e-42b4-8de0-be45a932b08f)
 
-10) To delete a container:
+# 10) To delete a container:
 
-`docker rm <container_id>`
+## `docker rm <container_id>`
 
-`docker rm 104dd5c5d5da`
+## `docker rm 104dd5c5d5da`
 
 ![image](https://github.com/user-attachments/assets/a023c78d-5dc2-45bf-ba13-1a48a1244dcd)
+
+## After deleting:
+
+![image](https://github.com/user-attachments/assets/5c440462-1d20-4624-bb0a-729ea8452729)
