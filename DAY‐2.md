@@ -80,8 +80,13 @@
 
 ![image](https://github.com/user-attachments/assets/5c440462-1d20-4624-bb0a-729ea8452729)
 
-11) Pulling another image:
+# 11) Pulling another image:
 
-`docker pull docker/getting-started`
+## `docker pull docker/getting-started`
 
 ![image](https://github.com/user-attachments/assets/031b0a29-6e87-43d6-9412-581a3f83cd1f)
+
+# To see the pulled image:
+
+
+![image](https://github.com/user-attachments/assets/32a351a0-5e18-4609-94d4-a806f29f9e0b)
