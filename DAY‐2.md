@@ -88,5 +88,10 @@
 
 # To see the pulled image:
 
+`docker images`
+or
+`docker image ls`
+
+ls=> list
 
 ![image](https://github.com/user-attachments/assets/32a351a0-5e18-4609-94d4-a806f29f9e0b)
