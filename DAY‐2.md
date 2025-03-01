@@ -114,3 +114,12 @@ ls=> list
 ## `docker ps`
 
 ![image](https://github.com/user-attachments/assets/44ea93f9-7e04-4518-be56-67142ece8c81)
+
+# 14) To change port
+
+`docker run -d -p host_port:container_port`
+
+`docker run -d -p 46:80`
+
+
+![image](https://github.com/user-attachments/assets/bb7d95d1-dc72-4f30-b698-cfa32bfefa68)
