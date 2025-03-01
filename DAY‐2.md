@@ -46,4 +46,4 @@
 
 `docker run hello-world`
 
-![image](https://github.com/user-attachments/assets/ba000f29-4d96-4dae-9714-2cbedc0d5459)
+![image](https://github.com/user-attachments/assets/afd7b58f-c909-4af6-849a-7bab2b61968d)
