@@ -18,3 +18,11 @@
 
 ![image](https://github.com/user-attachments/assets/a71d820a-0efb-480b-a4b2-b3bd64acbef9)
 
+
+5) To download docker image from DockerHub:
+
+`docker pull nginx` ---> to download the img from dockerhub, img name = nginx
+
+`docker images`     ----> to see the list of available images.
+
+![image](https://github.com/user-attachments/assets/a69adff3-6c1f-4f0f-8c3a-08d080ad7032)
