@@ -12,3 +12,7 @@
 
 
 ![image](https://github.com/user-attachments/assets/8b06c0cf-bd6f-435d-9be9-94a5cd118252)
+
+4) Running the app in localhost:5000:
+
+![image](https://github.com/user-attachments/assets/225d5b93-950e-45c7-b98e-c7000f096aae)
