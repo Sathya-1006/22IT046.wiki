@@ -109,3 +109,8 @@ ls=> list
 
 ![image](https://github.com/user-attachments/assets/a052e44c-9d6e-475c-a4c2-54577b19f260)
 
+`## docker ps -a`
+
+`## docker ps`
+
+![image](https://github.com/user-attachments/assets/44ea93f9-7e04-4518-be56-67142ece8c81)
