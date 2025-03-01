@@ -96,8 +96,16 @@ ls=> list
 
 ![image](https://github.com/user-attachments/assets/32a351a0-5e18-4609-94d4-a806f29f9e0b)
 
-12) To run docker image in fore-ground:
-    docker run docker/getting-started
+# 12) To run docker image in fore-ground:
+
+    `## docker run docker/getting-started`
 
 
 ![image](https://github.com/user-attachments/assets/9bd31534-f661-4994-98a4-4c92be469e6d)
+
+# 13) to run in background:
+
+## `docker run -d docker/getting-started`
+
+![image](https://github.com/user-attachments/assets/a052e44c-9d6e-475c-a4c2-54577b19f260)
+
