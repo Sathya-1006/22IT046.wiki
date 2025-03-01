@@ -47,3 +47,7 @@
 `docker run hello-world`
 
 ![image](https://github.com/user-attachments/assets/afd7b58f-c909-4af6-849a-7bab2b61968d)
+
+In docker desktop -> After running `docker run hello-world` command:
+
+![image](https://github.com/user-attachments/assets/7b7900fa-6938-44d4-b13e-9a4445c6906a)
