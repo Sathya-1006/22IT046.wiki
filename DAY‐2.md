@@ -51,3 +51,19 @@
 ## In docker desktop -> After running `docker run hello-world` command:
 
 ![image](https://github.com/user-attachments/assets/7b7900fa-6938-44d4-b13e-9a4445c6906a)
+
+# 9)To view container: 
+
+## `docker container ls`
+
+![image](https://github.com/user-attachments/assets/8c550f4b-fbaf-4481-8a2e-5e51701296db)
+
+## `docker ps`
+
+![image](https://github.com/user-attachments/assets/379e2eb3-0427-4694-ae08-641144aca3be)
+
+## `docker ps -a`
+
+-a => show all container
+
+![image](https://github.com/user-attachments/assets/57938453-256e-42b4-8de0-be45a932b08f)
