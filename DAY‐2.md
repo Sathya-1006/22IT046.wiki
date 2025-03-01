@@ -31,3 +31,14 @@
 ## `docker pull hello-world`
 
 ![image](https://github.com/user-attachments/assets/888f187a-639c-496f-8e30-fff6f51383db)
+
+# 7) To delete the image:
+
+## `docker rmi nginx`
+
+## `docker rmi image_name`
+
+-> rmi = remove image
+
+
+![image](https://github.com/user-attachments/assets/ddf97e4b-7b1b-4162-8466-6b60d486a0b3)
