@@ -117,9 +117,14 @@ ls=> list
 
 # 14) To change port
 
-`docker run -d -p host_port:container_port`
+## `docker run -d -p host_port:container_port`
 
-`docker run -d -p 46:80`
+## `docker run -d -p 46:80`
 
 
 ![image](https://github.com/user-attachments/assets/bb7d95d1-dc72-4f30-b698-cfa32bfefa68)
+
+## On running `http://localhost:46`:
+
+![image](https://github.com/user-attachments/assets/03201c35-2632-48ae-8e33-a27538591ce9)
+
