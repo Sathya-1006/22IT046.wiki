@@ -41,3 +41,9 @@
 -> rmi = remove image
 
 ![image](https://github.com/user-attachments/assets/773ea4b3-0439-4c07-a27a-018321fe45a1)
+
+8) To run docker image:
+
+`docker run hello-world`
+
+![image](https://github.com/user-attachments/assets/ba000f29-4d96-4dae-9714-2cbedc0d5459)
