@@ -50,3 +50,9 @@ Syntax => `docker push image_name-docker`
 ## `docker compose up`
 
 ![image](https://github.com/user-attachments/assets/6fabf9d4-e5f0-422e-8d7c-aa141d2c68b5)
+
+8) To run in background:
+
+`docker compose up -d`
+
+![image](https://github.com/user-attachments/assets/62f04e50-479c-48c1-ba62-ee1c232fbddb)
