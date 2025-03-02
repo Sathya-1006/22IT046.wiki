@@ -72,3 +72,6 @@ image-2 - naga's image
 ## localhost:5002/details
 
 ![image](https://github.com/user-attachments/assets/36e52cb5-bec9-45dd-af8e-91eac2d1c785)
+
+
+![image](https://github.com/user-attachments/assets/de74afa8-a823-4a00-8b92-bc07ecf2120f)
