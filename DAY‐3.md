@@ -14,3 +14,5 @@ Syntax - `docker build -t dockerhub_username.docker .`
 3) Docker login:
 
 ![image](https://github.com/user-attachments/assets/cb73aa26-d999-4182-a842-a0fd041f9e84)
+
+![image](https://github.com/user-attachments/assets/477cdd8b-d9d3-4cd1-af7c-4f2f5745ca22)
