@@ -10,3 +10,7 @@ Syntax - `docker build -t dockerhub_username.docker .`
 
 
 ![image](https://github.com/user-attachments/assets/536e99aa-2fde-430c-a78c-52fd01c627b4)
+
+3) Docker login:
+
+![image](https://github.com/user-attachments/assets/cb73aa26-d999-4182-a842-a0fd041f9e84)
