@@ -51,17 +51,24 @@ Syntax => `docker push image_name-docker`
 
 ![image](https://github.com/user-attachments/assets/6fabf9d4-e5f0-422e-8d7c-aa141d2c68b5)
 
-8) To run in background:
+# 8) To run in background:
 
-`docker compose up -d`
+## `docker compose up -d`
 
 ![image](https://github.com/user-attachments/assets/62f04e50-479c-48c1-ba62-ee1c232fbddb)
 
-9) To run megha's image:
+# 9) To run pulled image:
 
-localhost:5001/details
+image-1 - megha's image
+
+## localhost:5001/details
 
 5001=> port number set in compose.yml file.
 
-
 ![image](https://github.com/user-attachments/assets/f2687e65-9247-4aa2-beba-213ba3fd897c)
+
+image-2 - naga's image
+
+## localhost:5002/details
+
+![image](https://github.com/user-attachments/assets/36e52cb5-bec9-45dd-af8e-91eac2d1c785)
