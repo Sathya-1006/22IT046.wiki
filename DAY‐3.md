@@ -33,3 +33,13 @@ Syntax => `docker push image_name-docker`
 
 ![image](https://github.com/user-attachments/assets/12dad790-34ee-4f50-9fb4-221759550d86)
 
+# 5) Create compose.yml file in the same directory:
+
+![image](https://github.com/user-attachments/assets/2125fef2-22e6-41f1-9efe-85094edf65c9)
+
+# 6)To see images in docker desktop, 
+
+=> my images will be in images-> hub repository, 
+=> all images can be found in images-> local.
+
+![image](https://github.com/user-attachments/assets/605eb525-f6ef-4660-af33-bc11ee2056c2)
