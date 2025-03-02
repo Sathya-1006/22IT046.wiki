@@ -4,4 +4,9 @@
 
 # 2) To create a docker image:
 
+`docker build -t dockerhub_username.docker .`
+
+`docker build -t sathyapm1006/22it046-docker .`
+
+
 ![image](https://github.com/user-attachments/assets/536e99aa-2fde-430c-a78c-52fd01c627b4)
