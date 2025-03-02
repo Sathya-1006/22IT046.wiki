@@ -4,7 +4,7 @@
 
 # 2) To create a docker image:
 
-`docker build -t dockerhub_username.docker .`
+Syntax - `docker build -t dockerhub_username.docker .`
 
 `docker build -t sathyapm1006/22it046-docker .`
 
