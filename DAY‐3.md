@@ -13,7 +13,7 @@ Syntax - `docker build -t dockerhub_username.docker .`
 
 ![image](https://github.com/user-attachments/assets/536e99aa-2fde-430c-a78c-52fd01c627b4)
 
-3) Docker login:
+# 3) Docker login:
 
 ## `docker login`
 
@@ -23,8 +23,13 @@ Syntax - `docker build -t dockerhub_username.docker .`
 
 ![image](https://github.com/user-attachments/assets/477cdd8b-d9d3-4cd1-af7c-4f2f5745ca22)
 
-4) To push created images  to docker hub:
+# 4) To push created images to docker hub:
+
+Syntax => `docker push image_name-docker`
+
+`docker push sathyapm1006/22it046-docker`
 
 ![image](https://github.com/user-attachments/assets/66c49c45-3009-4781-afaa-b6e6491afb3d)
 
 ![image](https://github.com/user-attachments/assets/12dad790-34ee-4f50-9fb4-221759550d86)
+
