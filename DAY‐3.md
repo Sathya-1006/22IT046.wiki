@@ -44,3 +44,9 @@ Syntax => `docker push image_name-docker`
 => all images can be found in images-> local.
 
 ![image](https://github.com/user-attachments/assets/605eb525-f6ef-4660-af33-bc11ee2056c2)
+
+# 7) To pull images
+
+## `docker compose up`
+
+![image](https://github.com/user-attachments/assets/6fabf9d4-e5f0-422e-8d7c-aa141d2c68b5)
