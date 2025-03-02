@@ -40,6 +40,7 @@ Syntax => `docker push image_name-docker`
 # 6)To see images in docker desktop, 
 
 => my images will be in images-> hub repository, 
+
 => all images can be found in images-> local.
 
 ![image](https://github.com/user-attachments/assets/605eb525-f6ef-4660-af33-bc11ee2056c2)
