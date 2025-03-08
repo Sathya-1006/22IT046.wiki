@@ -9,3 +9,7 @@
 ![image](https://github.com/user-attachments/assets/00f7c443-a4e2-4659-8501-a6bca28eba09)
 
 ![image](https://github.com/user-attachments/assets/153cbbce-5635-4dd0-b140-e5b2d81acf66)
+
+# 3) Running docker-pipeline.yml:
+
+![image](https://github.com/user-attachments/assets/f8ff664e-73db-4ff9-85d4-09c6d6c0d1d3)
