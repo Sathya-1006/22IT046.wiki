@@ -7,3 +7,5 @@
 # 2) Running hello-world.yml:
 
 ![image](https://github.com/user-attachments/assets/00f7c443-a4e2-4659-8501-a6bca28eba09)
+
+![image](https://github.com/user-attachments/assets/153cbbce-5635-4dd0-b140-e5b2d81acf66)
