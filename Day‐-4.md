@@ -13,3 +13,9 @@
 # 3) Running docker-pipeline.yml:
 
 ![image](https://github.com/user-attachments/assets/f8ff664e-73db-4ff9-85d4-09c6d6c0d1d3)
+
+# 4) Completion:
+
+## After adding username and password:
+
+![image](https://github.com/user-attachments/assets/83e40d4d-6a51-484f-9dd8-4a7a2d1a8981)
