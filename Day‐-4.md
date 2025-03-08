@@ -19,3 +19,9 @@
 ## After adding username and password:
 
 ![image](https://github.com/user-attachments/assets/83e40d4d-6a51-484f-9dd8-4a7a2d1a8981)
+
+5) To add the username and password:
+
+settings => secrets and variables => secrets tab => NAME: DOCKERHUB_USERNAME => Values => Your dockerhub username
+
+settings => secrets and variables => Variables tab => DOCKERHUB_TOKEN => Values => Your dockerhub password 
